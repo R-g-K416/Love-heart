@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Love Heart Animation</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ==============================
+   MAIN HEART
+   ============================== */
+
+#heart {
+    position: relative;
+
+    width: 450px;
+    height: 450px;
+
+    max-width: 90vw;
+    max-height: 90vw;
+
+    overflow: visible;
+}
+
+/* ==============================
+   EVERY LOVE WORD
+   ============================== */
+
+.love {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 450px;
+    height: 450px;
+
+    margin-left: -225px;
+    margin-top: -225px;
+
+    pointer-events: none;
+}
+
+/*
+   Horizontal movement
+*/
+.love-horizontal {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    animation:
+        moveHorizontal
+        10s
+        infinite
+        alternate
+        ease-in-out;
+}
+
+/*
+   Vertical movement
+*/
+.love-vertical {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    animation:
+        moveVertical
+        20s
+        infinite
+        linear;
+}
+
+/* ==============================
+   TEXT
+   ============================== */
+
+.love-word {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    color: #ea80b0;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 22px;
+
+    font-weight: 400;
+
+    white-space: nowrap;
+
+    letter-spacing: 2px;
+
+    transform:
+        translateY(-100%)
+        rotateZ(-30deg);
+
+    text-shadow:
+        0 0 5px #fff,
+        0 0 10px rgba(255, 160, 200, .9);
+
+    user-select: none;
+}
+
+/* ==============================
+   HORIZONTAL MOTION
+   ============================== */
+
+@keyframes moveHorizontal {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(450px);
+    }
+}
+
+/* ==============================
+   VERTICAL HEART MOTION
+   ============================== */
+
+@keyframes moveVertical {
+
+    0% {
+        transform: translateY(180px);
+    }
+
+    10% {
+        transform: translateY(45px);
+    }
+
+    15% {
+        transform: translateY(5px);
+    }
+
+    18% {
+        transform: translateY(0);
+    }
+
+    20% {
+        transform: translateY(5px);
+    }
+
+    22% {
+        transform: translateY(35px);
+    }
+
+    24% {
+        transform: translateY(64px);
+    }
+
+    25% {
+        transform: translateY(112px);
+    }
+
+    26% {
+        transform: translateY(64px);
+    }
+
+    28% {
+        transform: translateY(35px);
+    }
+
+    30% {
+        transform: translateY(5px);
+    }
+
+    32% {
+        transform: translateY(0);
+    }
+
+    35% {
+        transform: translateY(5px);
+    }
+
+    40% {
+        transform: translateY(45px);
+    }
+
+    50% {
+        transform: translateY(180px);
+    }
+
+    71% {
+        transform: translateY(428px);
+    }
+
+    72.5% {
+        transform: translateY(441px);
+    }
+
+    75% {
+        transform: translateY(450px);
+    }
+
+    77.5% {
+        transform: translateY(441px);
+    }
+
+    79% {
+        transform: translateY(428px);
+    }
+
+    100% {
+        transform: translateY(180px);
+    }
+}
+
+/* ==============================
+   MOBILE SIZE
+   ============================== */
+
+@media (max-width: 600px) {
+
+    #heart {
+        transform: scale(.72);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="heart"></div>
+
+<script>
+
+/*
+=========================================
+WORDS USED IN THE HEART
+=========================================
+*/
+
+const words = [
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you",
+    "I love you"
+];
+
+
+/*
+=========================================
+CREATE THE 100 ANIMATED WORDS
+=========================================
+*/
+
+const heart = document.getElementById("heart");
+
+words.forEach((text, index) => {
+
+    const item = document.createElement("div");
+    item.className = "love";
+
+    const horizontal = document.createElement("div");
+    horizontal.className = "love-horizontal";
+
+    const vertical = document.createElement("div");
+    vertical.className = "love-vertical";
+
+    const word = document.createElement("div");
+    word.className = "love-word";
+
+    word.textContent = text;
+
+    /*
+      Every word starts at a different point
+      in the animation.
+
+      This stagger is what creates
+      the heart shape.
+    */
+
+    const delay = -(index + 1) * 0.3;
+
+    horizontal.style.animationDelay =
+        delay + "s";
+
+    vertical.style.animationDelay =
+        delay + "s";
+
+    horizontal.appendChild(vertical);
+
+    vertical.appendChild(word);
+
+    item.appendChild(horizontal);
+
+    heart.appendChild(item);
+});
+
+</script>
+
+</body>
+</html>
