@@ -61,9 +61,10 @@ body {
     pointer-events: none;
 }
 
-/*
-   Horizontal movement
-*/
+/* ==============================
+   HORIZONTAL MOVEMENT
+   ============================== */
+
 .love-horizontal {
     position: absolute;
 
@@ -81,9 +82,10 @@ body {
         ease-in-out;
 }
 
-/*
-   Vertical movement
-*/
+/* ==============================
+   VERTICAL MOVEMENT
+   ============================== */
+
 .love-vertical {
     position: absolute;
 
@@ -258,6 +260,14 @@ body {
 
 <div id="heart"></div>
 
+<!-- ==============================
+     BACKGROUND SONG
+     ============================== -->
+
+<audio id="song" autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
 <script>
 
 /*
@@ -364,19 +374,13 @@ const words = [
     "I love you",
     "I love you",
     "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
     "I love you"
 ];
 
 
 /*
 =========================================
-CREATE THE 100 ANIMATED WORDS
+CREATE THE ANIMATED WORDS
 =========================================
 */
 
@@ -401,9 +405,6 @@ words.forEach((text, index) => {
     /*
       Every word starts at a different point
       in the animation.
-
-      This stagger is what creates
-      the heart shape.
     */
 
     const delay = -(index + 1) * 0.3;
@@ -422,6 +423,34 @@ words.forEach((text, index) => {
 
     heart.appendChild(item);
 });
+
+
+/*
+=========================================
+BACKGROUND SONG
+=========================================
+*/
+
+const song = document.getElementById("song");
+
+/*
+   Normal speed = 1x
+*/
+
+song.playbackRate = 1;
+
+
+/*
+   Browsers may block autoplay with sound.
+   If the visitor clicks anywhere on the page,
+   the song will start automatically.
+*/
+
+document.addEventListener("click", () => {
+
+    song.play().catch(() => {});
+
+}, { once: true });
 
 </script>
 
