@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Love Heart Animation</title>
+<title>I Love You</title>
 
 <style>
 * {
@@ -118,22 +118,23 @@ body {
         Arial,
         sans-serif;
 
-    font-size: 22px;
+    font-size: 15px;
 
     font-weight: 400;
 
     white-space: nowrap;
 
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
 
     transform:
         translateY(-100%)
         rotateZ(-30deg);
-    
-text-shadow:
-    0 0 5px #fff,
-    0 0 12px #ff4fa3,
-    0 0 25px #ff4fa3;
+
+    text-shadow:
+        0 0 5px #fff,
+        0 0 12px #ff4fa3,
+        0 0 25px #ff4fa3;
+
     user-select: none;
 }
 
@@ -260,14 +261,6 @@ text-shadow:
 
 <div id="heart"></div>
 
-<!-- ==============================
-     BACKGROUND SONG
-     ============================== -->
-
-<audio id="song" autoplay loop>
-    <source src="song.mp3" type="audio/mpeg">
-</audio>
-
 <script>
 
 /*
@@ -277,106 +270,105 @@ WORDS USED IN THE HEART
 */
 
 const words = [
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you",
-    "I love you"
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You",
+    "I Love You"
 ];
-
 
 /*
 =========================================
@@ -407,7 +399,7 @@ words.forEach((text, index) => {
       in the animation.
     */
 
-    const delay = -(index + 1) * 0.3;
+    const delay = -(index + 1) * 0.22;
 
     horizontal.style.animationDelay =
         delay + "s";
@@ -423,34 +415,6 @@ words.forEach((text, index) => {
 
     heart.appendChild(item);
 });
-
-
-/*
-=========================================
-BACKGROUND SONG
-=========================================
-*/
-
-const song = document.getElementById("song");
-
-/*
-   Normal speed = 1x
-*/
-
-song.playbackRate = 1;
-
-
-/*
-   Browsers may block autoplay with sound.
-   If the visitor clicks anywhere on the page,
-   the song will start automatically.
-*/
-
-document.addEventListener("click", () => {
-
-    song.play().catch(() => {});
-
-}, { once: true });
 
 </script>
 
